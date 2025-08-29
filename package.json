@@ -1,0 +1,22 @@
+{
+  "name": "evo-like-bot",
+  "version": "1.0.0",
+  "description": "Evo-like Discord bot (starter) — moderation, avatar effects, tickets, economy, leveling",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.0.0",
+    "jimp": "^0.16.1",
+    "sqlite3": "^5.1.6",
+    "node-fetch": "^2.6.7",
+    "moment": "^2.29.4"
+  }
+}
